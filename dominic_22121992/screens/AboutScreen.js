@@ -5,7 +5,7 @@ export default function AboutScreen() {
     <View style={{ padding: 20 }}>
       <Text>Campus Connect</Text>
       <Text>A simple app for UG students.</Text>
-      <Text>Your Name — 10912345</Text>
+      <Text>Dominic Fatonade — 22121992</Text>
     </View>
   );
 }

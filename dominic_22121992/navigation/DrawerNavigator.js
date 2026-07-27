@@ -13,7 +13,7 @@ export default function DrawerNavigator({ profile, setProfile }) {
       <Drawer.Screen name="Dashboard">
         {(props) => <TabNavigator {...props} profile={profile} setProfile={setProfile} />}
       </Drawer.Screen>
-      <Drawer.Screen name="Announcements" component={AnnouncementScreen} />
+      <Drawer.Screen name="Announcements" component={AnnouncementsScreen} />
       <Drawer.Screen name="About" component={AboutScreen} />
       <Drawer.Screen name="Help & Support" component={HelpScreen} />
     </Drawer.Navigator>
